@@ -182,6 +182,11 @@ See `2_phase2_fine_tuning/README.md` for the best-result model table, output pat
 - **Leaf CT Hub:** [leafcthub.github.io](https://leafcthub.github.io/) — dataset database and corpus documentation.
 - **Segmentation App:** [Hugging Face Space](https://huggingface.co/spaces/WorasitSangjan/Leaf-CT-Segmentation) — interactive application for using the final leaf microCT segmentation models.
 
+### Video Walkthroughs
+
+- **Leaf CT Hub:** [Find and download open plant leaf X-ray micro-CT data (YouTube)](https://www.youtube.com/watch?v=Zh4mUfBQLsw)
+- **Leaf CT Segmentation App:** [Segment leaf micro-CT images in your browser — web, Colab, Windows, Mac (YouTube)](https://www.youtube.com/watch?v=huEzQsK42t4)
+
 ---
 
 ## Contact
